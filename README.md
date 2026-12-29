@@ -127,9 +127,9 @@ npm run dev
 *Key predictive and decision-intelligence modules including Festival-Aware Demand Forecasting, Inventory & Receivables Aging, What-If Simulation, and grounded Ask Vyapar AI.*
 
 ## Project Demo
-[Watch the VyaparPulse Demo Video (MP4 — 1280×720 HD)](demo/vyaparpulse_demo.mp4)
+[Watch the Narrated VyaparPulse Demo Video (MP4 — 2m 44s, 1280×720 HD with AI Voiceover)](demo/vyaparpulse_demo.mp4)
 
-*Walkthrough showcasing the Demo Client overview, Explainable Priority Actions, Festival-Aware Demand Forecasting, Inventory EOQ & Receivables Aging, Customer RFM & Cross-Sell Bundles, Interactive What-If Simulator, 4 Specialized Offline AI Assistants, and Manual Company Creation / CSV Data Hub.*
+*Narrated walkthrough (Indian English AI voiceover) showcasing the Relay-inspired showcase landing page, Demo Client overview, Explainable Priority Actions, Festival-Aware Demand Forecasting, Inventory EOQ & Receivables Aging, Customer RFM & Cross-Sell Bundles, Interactive What-If Simulator, 4 Specialized Offline AI Assistants, and Manual Company Creation / CSV Data Hub.*
 
 **External Link (YouTube / Drive, optional):** `[Add external video link here if uploaded]`
 
