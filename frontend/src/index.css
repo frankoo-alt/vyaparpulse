@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: #05070e;
+    color: #f3f6fb;
+  }
+
+  /* Custom subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #05070e;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.22);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.45);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Relay-inspired frosted obsidian glass card */
+.card {
+  background: linear-gradient(180deg, rgba(16, 22, 36, 0.88) 0%, rgba(10, 14, 24, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.card-hover {
+  transition: all 0.2s ease;
+}
+.card-hover:hover {
+  border-color: rgba(34, 211, 238, 0.4);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(34, 211, 238, 0.14);
+}
+
+/* Glowing cyan-indigo fiber-optic ribbon pulse */
+@keyframes ribbonGlow {
+  0%, 100% { opacity: 0.72; filter: drop-shadow(0 0 12px rgba(34, 211, 238, 0.45)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 22px rgba(99, 102, 241, 0.65)); }
+}
+.ribbon-glow {
+  animation: ribbonGlow 6s ease-in-out infinite;
+}
+
+@keyframes floatTilt {
+  0%, 100% { transform: perspective(1200px) rotateY(-8deg) rotateX(4deg) translateY(0px); }
+  50% { transform: perspective(1200px) rotateY(-6deg) rotateX(3deg) translateY(-8px); }
+}
+.hero-tilt-window {
+  animation: floatTilt 7s ease-in-out infinite;
+}
+
+/* ---------- Scoped Relay Dark-Glass Adaptation for Dashboard Views ---------- */
+.vp-dark-shell .bg-white {
+  background-color: rgba(13, 18, 30, 0.88) !important;
+  color: #f1f5f9;
+}
+.vp-dark-shell .bg-slate-50,
+.vp-dark-shell .bg-slate-50\/70,
+.vp-dark-shell .bg-slate-50\/60,
+.vp-dark-shell .bg-slate-50\/40 {
+  background-color: rgba(15, 23, 42, 0.55) !important;
+}
+.vp-dark-shell .bg-slate-100 {
+  background-color: rgba(30, 41, 59, 0.68) !important;
+}
+.vp-dark-shell .bg-slate-200 {
+  background-color: rgba(51, 65, 85, 0.75) !important;
+}
+.vp-dark-shell .bg-slate-900 {
+  background-color: #22d3ee !important;
+  color: #041016 !important;
+}
+.vp-dark-shell .bg-slate-900:hover {
+  background-color: #67e8f9 !important;
+}
+.vp-dark-shell .bg-emerald-600 {
+  background-color: #22d3ee !important;
+  color: #041016 !important;
+}
+.vp-dark-shell .bg-emerald-600:hover {
+  background-color: #67e8f9 !important;
+}
+.vp-dark-shell .bg-emerald-50,
+.vp-dark-shell .bg-emerald-50\/70,
+.vp-dark-shell .bg-emerald-50\/50,
+.vp-dark-shell .bg-emerald-100,
+.vp-dark-shell .bg-emerald-100\/70 {
+  background-color: rgba(34, 211, 238, 0.11) !important;
+}
+.vp-dark-shell .bg-sky-50,
+.vp-dark-shell .bg-sky-100 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+.vp-dark-shell .bg-amber-50,
+.vp-dark-shell .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.12) !important;
+}
+.vp-dark-shell .bg-rose-50,
+.vp-dark-shell .bg-rose-50\/70,
+.vp-dark-shell .bg-rose-50\/50 {
+  background-color: rgba(244, 63, 94, 0.12) !important;
+}
+.vp-dark-shell .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.14) !important;
+}
+.vp-dark-shell .from-white {
+  --tw-gradient-from: rgba(16, 22, 36, 0.92) var(--tw-gradient-from-position) !important;
+}
+.vp-dark-shell .to-emerald-50\/30 {
+  --tw-gradient-to: rgba(34, 211, 238, 0.08) var(--tw-gradient-to-position) !important;
+}
+
+/* Text colors inside dark glass */
+.vp-dark-shell .text-slate-900,
+.vp-dark-shell .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+.vp-dark-shell .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+.vp-dark-shell .text-slate-600 {
+  color: #94a3b8 !important;
+}
+.vp-dark-shell .text-slate-500 {
+  color: #7c8ca3 !important;
+}
+.vp-dark-shell .text-slate-400 {
+  color: #64748b !important;
+}
+.vp-dark-shell .text-emerald-900,
+.vp-dark-shell .text-emerald-800,
+.vp-dark-shell .text-emerald-700,
+.vp-dark-shell .text-emerald-600 {
+  color: #67e8f9 !important;
+}
+.vp-dark-shell .text-sky-700,
+.vp-dark-shell .text-sky-600 {
+  color: #a5b4fc !important;
+}
+.vp-dark-shell .text-amber-900,
+.vp-dark-shell .text-amber-700,
+.vp-dark-shell .text-amber-600 {
+  color: #fbbf24 !important;
+}
+.vp-dark-shell .text-rose-900,
+.vp-dark-shell .text-rose-700,
+.vp-dark-shell .text-rose-600 {
+  color: #fb7185 !important;
+}
+.vp-dark-shell .text-indigo-700 {
+  color: #a5b4fc !important;
+}
+
+/* Ensure crisp dark text inside solid cyan buttons */
+.vp-dark-shell button.bg-emerald-600,
+.vp-dark-shell a.bg-emerald-600,
+.vp-dark-shell button.bg-slate-900,
+.vp-dark-shell .bg-emerald-600 .text-white,
+.vp-dark-shell .bg-slate-900 .text-white {
+  color: #041016 !important;
+}
+.vp-dark-shell .bg-emerald-600.text-white,
+.vp-dark-shell .bg-slate-900.text-white {
+  color: #041016 !important;
+}
+
+/* Borders */
+.vp-dark-shell .border-slate-200,
+.vp-dark-shell .border-slate-200\/80,
+.vp-dark-shell .border-slate-200\/70,
+.vp-dark-shell .border-slate-100,
+.vp-dark-shell .border-slate-300 {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+.vp-dark-shell .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+.vp-dark-shell .border-emerald-200,
+.vp-dark-shell .border-emerald-200\/80,
+.vp-dark-shell .border-emerald-200\/70,
+.vp-dark-shell .border-emerald-200\/60,
+.vp-dark-shell .border-emerald-300,
+.vp-dark-shell .border-emerald-500 {
+  border-color: rgba(34, 211, 238, 0.35) !important;
+}
+.vp-dark-shell .border-rose-200,
+.vp-dark-shell .border-rose-200\/80,
+.vp-dark-shell .border-rose-200\/60 {
+  border-color: rgba(244, 63, 94, 0.32) !important;
+}
+.vp-dark-shell .border-amber-200,
+.vp-dark-shell .border-amber-200\/80 {
+  border-color: rgba(245, 158, 11, 0.32) !important;
+}
+
+/* Hover rows & inputs */
+.vp-dark-shell .hover\:bg-slate-50:hover,
+.vp-dark-shell .hover\:bg-slate-50\/80:hover {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+.vp-dark-shell input,
+.vp-dark-shell select,
+.vp-dark-shell textarea {
+  background-color: rgba(9, 13, 24, 0.9) !important;
+  color: #f1f5f9 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+.vp-dark-shell input::placeholder,
+.vp-dark-shell textarea::placeholder {
+  color: #64748b !important;
+}
+.vp-dark-shell input[type='range'] {
+  background-color: transparent !important;
+  accent-color: #22d3ee !important;
+}
+
+/* Recharts dark tooltip & grid polish */
+.vp-dark-shell .recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.07) !important;
+}
+.vp-dark-shell .recharts-text {
+  fill: #94a3b8 !important;
+}
+.vp-dark-shell .recharts-default-tooltip {
+  background-color: rgba(10, 14, 24, 0.96) !important;
+  border: 1px solid rgba(34, 211, 238, 0.35) !important;
+  border-radius: 12px !important;
+  color: #f1f5f9 !important;
+}
+.vp-dark-shell .recharts-tooltip-label {
+  color: #67e8f9 !important;
+  font-weight: 600 !important;
+}
+.vp-dark-shell .recharts-tooltip-item {
+  color: #e2e8f0 !important;
+}
