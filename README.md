@@ -134,10 +134,10 @@ npm run dev
 **External Link (YouTube / Drive, optional):** `[Add external video link here if uploaded]`
 
 ## Team Contributions
-- **Najaah Kappil (Team Leader):** Project leadership, architecture & coordination
-- **Sabith Ali C (Member):** Development & implementation
-- **Vyshnav V (Member):** Development & analytics
-- **Nagalekshmi T K (Member):** Research, testing & documentation
+- **Najaah Kappil:** Team Leader
+- **Sabith Ali C:** Member
+- **Vyshnav V:** Member
+- **Nagalekshmi T K:** Member
 
 ---
 Built at the KLWIC Business Analytics Hackathon.
