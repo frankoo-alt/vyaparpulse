@@ -8,10 +8,10 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 **Team Name:** TEAM ZERO
 
 **Team Members:**
-- Najaah Kappil - Adi Shankara Institute of Engineering and Technology
-- Sabith Ali C - Adi Shankara Institute of Engineering and Technology
-- Vyshnav V - Adi Shankara Institute of Engineering and Technology
-- Nagalekshmi T K - Adi Shankara Institute of Engineering and Technology
+- Najaah Kappil (Team Leader) - Adi Shankara Institute of Engineering and Technology
+- Sabith Ali C (Member) - Adi Shankara Institute of Engineering and Technology
+- Vyshnav V (Member) - Adi Shankara Institute of Engineering and Technology
+- Nagalekshmi T K (Member) - Adi Shankara Institute of Engineering and Technology
 
 **Hosted Project Link (if available):** `[Add hosted link here]`
 
@@ -134,10 +134,10 @@ npm run dev
 **External Link (YouTube / Drive, optional):** `[Add external video link here if uploaded]`
 
 ## Team Contributions
-- **Najaah Kappil:** [Contribution]
-- **Sabith Ali C:** [Contribution]
-- **Vyshnav V:** [Contribution]
-- **Nagalekshmi T K:** [Contribution]
+- **Najaah Kappil (Team Leader):** Project leadership, architecture & coordination
+- **Sabith Ali C (Member):** Development & implementation
+- **Vyshnav V (Member):** Development & analytics
+- **Nagalekshmi T K (Member):** Research, testing & documentation
 
 ---
 Built at the KLWIC Business Analytics Hackathon.
