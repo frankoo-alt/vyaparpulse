@@ -33,7 +33,7 @@ from .company_store import (
     get_company_config,
     list_user_companies,
 )
-from .data_generator import generate_business_dataset, list_businesses
+from .data_generator import PROFILES, generate_business_dataset, list_businesses
 from .ingestion import ingest_custom_csv, preview_csv
 
 app = FastAPI(
@@ -55,8 +55,8 @@ _CUSTOM_STORE: Dict[str, Dict] = {}
 
 
 def _get_dataset(business_id: str) -> Dict:
-    if business_id == "demo":
-        return generate_business_dataset("demo")
+    if business_id in PROFILES:
+        return generate_business_dataset(business_id)
     if business_id == "custom":
         if "custom" not in _CUSTOM_STORE:
             raise HTTPException(status_code=404, detail="No standalone CSV dataset uploaded yet.")
@@ -152,8 +152,8 @@ def save_company(req: CompanyCreateRequest):
 
 @app.delete("/api/companies/{company_id}")
 def remove_company(company_id: str):
-    if company_id == "demo":
-        raise HTTPException(status_code=400, detail="The built-in Demo Client cannot be deleted.")
+    if company_id in PROFILES:
+        raise HTTPException(status_code=400, detail="Built-in demo businesses cannot be deleted.")
     if not delete_company(company_id):
         raise HTTPException(status_code=404, detail="Company not found.")
     return {"deleted": True, "id": company_id}
@@ -286,7 +286,7 @@ async def upload_commit(
     try:
         mapping = json.loads(mapping_json)
         ds = ingest_custom_csv(content, mapping, dataset_name)
-        if target_company_id and target_company_id not in ("demo", "custom"):
+        if target_company_id and target_company_id not in PROFILES and target_company_id != "custom":
             updated = attach_csv_to_company(target_company_id, ds)
             return {"profile": updated["profile"], "data_quality": ds["data_quality"]}
         _CUSTOM_STORE["custom"] = ds

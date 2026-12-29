@@ -318,7 +318,8 @@ def compute_forecast(
     train_idx = full_idx[:-test_size]
     test_idx = full_idx[-test_size:]
     start_ref = full_idx[0]
-    sens = 0.95 if dataset["profile"]["id"] == "demo" else 0.75
+    sens_map = {"demo": 0.95, "demo-cafe": 0.65, "demo-pharmacy": 0.22}
+    sens = sens_map.get(dataset["profile"]["id"], 0.75)
 
     def metrics(actual: np.ndarray, pred: np.ndarray) -> Dict[str, float]:
         pred = np.maximum(pred, 0.0)

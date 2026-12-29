@@ -107,7 +107,91 @@ DEMO_PROFILE = BusinessProfile(
     ],
 )
 
-PROFILES: Dict[str, BusinessProfile] = {DEMO_PROFILE.id: DEMO_PROFILE}
+DEMO_CAFE_PROFILE = BusinessProfile(
+    id="demo-cafe",
+    name="Demo Artisan Café & Bakery",
+    sector="Demo Food & Beverage",
+    city="Bengaluru, Karnataka",
+    tagline="High-frequency café & bakery — UPI-heavy, weekend peaks, combo bundles & perishable stock",
+    currency="INR",
+    festival_sensitivity=0.65,
+    weekend_lift=1.52,
+    daily_orders_base=46,
+    growth_rate_18m=0.28,
+    credit_share=0.05,
+    payment_weights={"UPI": 0.68, "Card": 0.21, "Cash": 0.06, "Credit": 0.05},
+    customers_count=210,
+    seed=505,
+    fixed_expenses_monthly={
+        "Café Rent (Indiranagar)": 115000,
+        "Baristas & Kitchen Staff": 148000,
+        "Electricity & Cold Storage": 32000,
+        "Digital Ads & Delivery Fees": 54000,
+        "Packaging & Disposables": 29000,
+    },
+    skus=[
+        {"sku": "CF-101", "name": "Specialty Cappuccino 300ml", "category": "Hot Coffee", "price": 220, "cost": 68, "gst": 5, "stock": 18, "lead_days": 3, "demand_w": 1.65, "supplier": "Chikmagalur Roasters"},
+        {"sku": "CF-102", "name": "Iced Hazelnut Latte", "category": "Cold Brews", "price": 265, "cost": 88, "gst": 5, "stock": 14, "lead_days": 4, "demand_w": 1.42, "supplier": "Chikmagalur Roasters"},
+        {"sku": "CF-103", "name": "Classic Cold Coffee Jar", "category": "Cold Brews", "price": 240, "cost": 82, "gst": 5, "stock": 22, "lead_days": 3, "demand_w": 1.28, "supplier": "Dairy Fresh Hub"},
+        {"sku": "CF-104", "name": "Butter Croissant", "category": "Bakery", "price": 175, "cost": 64, "gst": 5, "stock": 12, "lead_days": 2, "demand_w": 1.38, "supplier": "In-House Bakery"},
+        {"sku": "CF-105", "name": "Chocolate Truffle Slice", "category": "Desserts", "price": 290, "cost": 112, "gst": 18, "stock": 10, "lead_days": 2, "demand_w": 1.05, "supplier": "In-House Bakery"},
+        {"sku": "CF-106", "name": "Sourdough Paneer Sandwich", "category": "Savory Bites", "price": 320, "cost": 145, "gst": 5, "stock": 16, "lead_days": 2, "demand_w": 1.18, "supplier": "Artisan Kitchen Co."},
+        {"sku": "CF-107", "name": "Masala Chai Flask (4 cup)", "category": "Tea & Infusions", "price": 280, "cost": 92, "gst": 5, "stock": 48, "lead_days": 4, "demand_w": 0.94, "supplier": "Assam Leaf Guild"},
+        {"sku": "CF-108", "name": "Filter Coffee Pack 500g", "category": "Retail Beans", "price": 460, "cost": 295, "gst": 5, "stock": 120, "lead_days": 7, "demand_w": 0.42, "supplier": "Coorg Estates"},
+        {"sku": "CF-109", "name": "Single-Origin Pour Over Tin", "category": "Retail Beans", "price": 790, "cost": 540, "gst": 12, "stock": 145, "lead_days": 10, "demand_w": 0.16, "supplier": "Coorg Estates"},
+        {"sku": "CF-110", "name": "Blueberry Cheesecake Jar", "category": "Desserts", "price": 340, "cost": 152, "gst": 18, "stock": 38, "lead_days": 3, "demand_w": 0.78, "supplier": "In-House Bakery"},
+        {"sku": "CF-111", "name": "Peri Peri Veg Puff (2pc)", "category": "Savory Bites", "price": 150, "cost": 74, "gst": 5, "stock": 56, "lead_days": 2, "demand_w": 1.10, "supplier": "Artisan Kitchen Co."},
+        {"sku": "CF-112", "name": "Sparkling Water Bottle 500ml", "category": "Beverages", "price": 95, "cost": 72, "gst": 18, "stock": 210, "lead_days": 5, "demand_w": 0.85, "supplier": "AquaBev Wholesale"},
+        {"sku": "CF-113", "name": "Matcha Green Tea Tin 100g", "category": "Tea & Infusions", "price": 680, "cost": 465, "gst": 12, "stock": 110, "lead_days": 12, "demand_w": 0.14, "supplier": "Zen Imports"},
+        {"sku": "CF-114", "name": "Corporate Cookie Gift Box", "category": "Bakery", "price": 850, "cost": 420, "gst": 18, "stock": 44, "lead_days": 6, "demand_w": 0.54, "supplier": "In-House Bakery"},
+    ],
+)
+
+DEMO_PHARMACY_PROFILE = BusinessProfile(
+    id="demo-pharmacy",
+    name="Demo MedCare Pharmacy",
+    sector="Demo Healthcare & Retail",
+    city="Chennai, Tamil Nadu",
+    tagline="Neighborhood pharmacy & wellness store — high repeat refills, OTC staples & steady demand",
+    currency="INR",
+    festival_sensitivity=0.22,
+    weekend_lift=0.92,
+    daily_orders_base=38,
+    growth_rate_18m=0.16,
+    credit_share=0.12,
+    payment_weights={"UPI": 0.54, "Cash": 0.22, "Card": 0.12, "Credit": 0.12},
+    customers_count=195,
+    seed=606,
+    fixed_expenses_monthly={
+        "Store Rent (Anna Nagar)": 62000,
+        "Pharmacists & Staff": 126000,
+        "Cold-Chain & Power": 19500,
+        "Billing Software & Compliance": 11000,
+        "Home Delivery Riders": 24000,
+    },
+    skus=[
+        {"sku": "PH-101", "name": "Paracetamol 650mg Strip (15)", "category": "OTC Essentials", "price": 34, "cost": 22, "gst": 12, "stock": 42, "lead_days": 3, "demand_w": 1.85, "supplier": "SouthMed Pharma"},
+        {"sku": "PH-102", "name": "Vitamin D3 Weekly Pack", "category": "Supplements", "price": 185, "cost": 118, "gst": 12, "stock": 18, "lead_days": 5, "demand_w": 1.25, "supplier": "VitaPlus Dist."},
+        {"sku": "PH-103", "name": "ORS Electrolyte Sachet (10pk)", "category": "OTC Essentials", "price": 210, "cost": 148, "gst": 12, "stock": 14, "lead_days": 4, "demand_w": 1.15, "supplier": "SouthMed Pharma"},
+        {"sku": "PH-104", "name": "Omega-3 Softgels (60ct)", "category": "Supplements", "price": 690, "cost": 430, "gst": 18, "stock": 52, "lead_days": 7, "demand_w": 0.72, "supplier": "VitaPlus Dist."},
+        {"sku": "PH-105", "name": "Digital Thermometer Pro", "category": "Diagnostics", "price": 395, "cost": 238, "gst": 12, "stock": 15, "lead_days": 6, "demand_w": 0.76, "supplier": "MediTech Supply"},
+        {"sku": "PH-106", "name": "Blood Pressure Monitor", "category": "Diagnostics", "price": 2150, "cost": 1480, "gst": 12, "stock": 46, "lead_days": 10, "demand_w": 0.24, "supplier": "MediTech Supply"},
+        {"sku": "PH-107", "name": "Diabetic Glucometer Strips 50", "category": "Chronic Care", "price": 1120, "cost": 890, "gst": 12, "stock": 12, "lead_days": 5, "demand_w": 1.32, "supplier": "CareSync Labs"},
+        {"sku": "PH-108", "name": "Daily Multivitamin (30 tabs)", "category": "Supplements", "price": 360, "cost": 210, "gst": 18, "stock": 64, "lead_days": 6, "demand_w": 1.05, "supplier": "VitaPlus Dist."},
+        {"sku": "PH-109", "name": "Hand Sanitizer Gel 500ml", "category": "Hygiene", "price": 220, "cost": 152, "gst": 18, "stock": 310, "lead_days": 6, "demand_w": 0.44, "supplier": "CleanCare Wholesale"},
+        {"sku": "PH-110", "name": "N95 Mask Box (20pc)", "category": "Hygiene", "price": 490, "cost": 310, "gst": 5, "stock": 210, "lead_days": 9, "demand_w": 0.14, "supplier": "CleanCare Wholesale"},
+        {"sku": "PH-111", "name": "Herbal Cough Syrup 100ml", "category": "OTC Essentials", "price": 135, "cost": 84, "gst": 12, "stock": 19, "lead_days": 4, "demand_w": 1.18, "supplier": "AyurCure Hub"},
+        {"sku": "PH-112", "name": "Antiseptic Liquid 1L", "category": "Hygiene", "price": 385, "cost": 272, "gst": 18, "stock": 58, "lead_days": 5, "demand_w": 0.88, "supplier": "CleanCare Wholesale"},
+        {"sku": "PH-113", "name": "Infant Formula Tin 400g", "category": "Baby Care", "price": 540, "cost": 468, "gst": 18, "stock": 16, "lead_days": 5, "demand_w": 0.96, "supplier": "NutriBaby Dist."},
+        {"sku": "PH-114", "name": "Infrared Forehead Scanner", "category": "Diagnostics", "price": 1850, "cost": 1240, "gst": 12, "stock": 92, "lead_days": 14, "demand_w": 0.12, "supplier": "MediTech Supply"},
+    ],
+)
+
+PROFILES: Dict[str, BusinessProfile] = {
+    DEMO_PROFILE.id: DEMO_PROFILE,
+    DEMO_CAFE_PROFILE.id: DEMO_CAFE_PROFILE,
+    DEMO_PHARMACY_PROFILE.id: DEMO_PHARMACY_PROFILE,
+}
 
 CLIENT_FIRST = [
     "Aarav", "Ananya", "Rohan", "Priya", "Karthik", "Divya", "Arjun", "Meera",
@@ -149,6 +233,14 @@ def _generate_customers(profile: BusinessProfile, rng: np.random.Generator) -> p
             "credit_terms_days": terms_days,
         })
     return pd.DataFrame(rows)
+
+
+def _get_affinity_pairs(business_id: str) -> List[Tuple[int, int, float]]:
+    if business_id == "demo-cafe":
+        return [(0, 3, 0.62), (1, 4, 0.50), (2, 5, 0.48), (0, 10, 0.44), (6, 10, 0.42)]
+    if business_id == "demo-pharmacy":
+        return [(0, 2, 0.54), (1, 7, 0.58), (6, 4, 0.46), (10, 0, 0.52), (12, 11, 0.40)]
+    return AFFINITY_PAIRS
 
 
 def generate_business_dataset(business_id: str = "demo") -> Dict:
@@ -212,7 +304,7 @@ def generate_business_dataset(business_id: str = "demo") -> Dict:
 
             first_idx = int(rng.choice(len(sku_df), p=sku_probs))
             item_indices = [first_idx]
-            for a, b, prob in AFFINITY_PAIRS:
+            for a, b, prob in _get_affinity_pairs(business_id):
                 if first_idx == a and rng.random() < prob:
                     item_indices.append(b)
                 elif first_idx == b and rng.random() < prob * 0.65:
