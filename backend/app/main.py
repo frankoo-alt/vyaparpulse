@@ -5,11 +5,13 @@ from __future__ import annotations
 import csv
 import io
 import json
+from pathlib import Path
 from typing import Dict, List, Optional
 
 from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse
+from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from .analytics import (
@@ -348,3 +350,22 @@ def export_sample_csv(business_id: str = Query("demo")):
         media_type="text/csv",
         headers={"Content-Disposition": f'attachment; filename="sample_{business_id}.csv"'},
     )
+
+
+# ---- Serve production React frontend build (used by VyaparPulse.exe desktop app) ----
+_DIST_DIR = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist"
+if (_DIST_DIR / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=str(_DIST_DIR / "assets")), name="assets")
+
+
+@app.get("/{full_path:path}")
+def serve_spa(full_path: str):
+    if full_path.startswith("api/"):
+        raise HTTPException(status_code=404, detail="API endpoint not found.")
+    candidate = _DIST_DIR / full_path
+    if full_path and candidate.is_file():
+        return FileResponse(str(candidate))
+    index_file = _DIST_DIR / "index.html"
+    if index_file.is_file():
+        return FileResponse(str(index_file))
+    raise HTTPException(status_code=404, detail="Frontend build not found. Run 'npm run build' in frontend/.")
