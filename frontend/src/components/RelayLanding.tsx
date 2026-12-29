@@ -440,7 +440,7 @@ export default function RelayLanding({
                   Empowering Indian MSMEs with explainable, offline-first data intelligence.
                 </p>
                 <div className="flex flex-wrap gap-2 font-mono text-[10px] text-slate-400">
-                  {['TEAM ZERO', 'KLWIC', 'INR ₹', 'ASIET'].map((tag) => (
+                  {['TEAM 2', 'KLWIC', 'INR ₹', 'ASIET'].map((tag) => (
                     <span key={tag} className="px-2.5 py-1 rounded-md border border-white/10 bg-white/[0.03]">
                       {tag}
                     </span>
@@ -493,7 +493,7 @@ export default function RelayLanding({
           {/* Minimal Footer */}
           <footer className="mt-8 flex flex-wrap items-center justify-between gap-4 text-[11px] text-slate-500">
             <span className="font-semibold text-slate-300">
-              TEAM ZERO — Najaah Kappil · Sabith Ali C · Vyshnav V · Nagalekshmi T K
+              TEAM 2 — Najaah Kappil · Sabith Ali C · Vyshnav V · Nagalekshmi T K
             </span>
             <span>Adi Shankara Institute of Engineering and Technology · KLWIC Hackathon</span>
           </footer>

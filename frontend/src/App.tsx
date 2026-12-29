@@ -178,7 +178,7 @@ export default function App() {
 
             <div className="p-4 border-t border-white/[0.07] space-y-2.5">
               <div className="rounded-xl bg-white/[0.03] border border-white/[0.08] p-3">
-                <p className="font-mono text-[10px] font-bold uppercase text-cyan-300">TEAM ZERO · KLWIC</p>
+                <p className="font-mono text-[10px] font-bold uppercase text-cyan-300">TEAM 2 · KLWIC</p>
                 <p className="text-xs font-semibold text-slate-200 mt-0.5">Empowering MSMEs with AI</p>
                 <p className="font-mono text-[10px] text-slate-500 mt-1">
                   INR (₹ / Rs.) · {llmApiKey ? 'LLM' : '100% offline'}

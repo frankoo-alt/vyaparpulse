@@ -5,7 +5,7 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 
 ## Basic Details
 
-**Team Name:** TEAM ZERO
+**Team Name:** TEAM 2
 
 **Team Members:**
 - Najaah Kappil (Team Leader) - Adi Shankara Institute of Engineering and Technology

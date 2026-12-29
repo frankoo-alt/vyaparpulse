@@ -1,6 +1,6 @@
-# VyaparPulse — 5-Minute Presentation Script (TEAM ZERO)
+# VyaparPulse — 5-Minute Presentation Script (TEAM 2)
 
-**Team:** TEAM ZERO — Adi Shankara Institute of Engineering and Technology  
+**Team:** TEAM 2 — Adi Shankara Institute of Engineering and Technology  
 **Members:** Najaah Kappil (Team Leader), Sabith Ali C, Vyshnav V, Nagalekshmi T K  
 **Deck:** Open [vyaparpulse_deck.html](vyaparpulse_deck.html) in Chrome/Edge → press **`F`** for fullscreen, **`→`** to advance, **`N`** to toggle speaker notes.  
 **Total Duration:** `5:00` (300 seconds)
@@ -8,7 +8,7 @@
 ---
 
 ### Slide 1 — Title Slide (`0:00 – 0:20`, 20s) · *Najaah Kappil (Team Leader)*
-> "Good morning/afternoon judges! We are **TEAM ZERO** from Adi Shankara Institute of Engineering and Technology. Today we're presenting **VyaparPulse**—an AI-enabled Decision Intelligence OS that helps Indian MSMEs shift from gut-feel operations to verified, INR-quantified data-driven decisions."
+> "Good morning/afternoon judges! We are **TEAM 2** from Adi Shankara Institute of Engineering and Technology. Today we're presenting **VyaparPulse**—an AI-enabled Decision Intelligence OS that helps Indian MSMEs shift from gut-feel operations to verified, INR-quantified data-driven decisions."
 
 ---
 
