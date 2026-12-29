@@ -10,7 +10,7 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 **Team Members:**
 - Najaah Kappil - Adi Shankara Institute of Engineering and Technology
 - Sabith Ali C - Adi Shankara Institute of Engineering and Technology
-- Vyshanv V - Adi Shankara Institute of Engineering and Technology
+- Vyshnav V - Adi Shankara Institute of Engineering and Technology
 - Nagalekshmi T K - Adi Shankara Institute of Engineering and Technology
 
 **Hosted Project Link (if available):** `[Add hosted link here]`
@@ -136,7 +136,7 @@ npm run dev
 ## Team Contributions
 - **Najaah Kappil:** [Contribution]
 - **Sabith Ali C:** [Contribution]
-- **Vyshanv V:** [Contribution]
+- **Vyshnav V:** [Contribution]
 - **Nagalekshmi T K:** [Contribution]
 
 ---

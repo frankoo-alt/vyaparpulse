@@ -493,7 +493,7 @@ export default function RelayLanding({
           {/* Minimal Footer */}
           <footer className="mt-8 flex flex-wrap items-center justify-between gap-4 text-[11px] text-slate-500">
             <span className="font-semibold text-slate-300">
-              TEAM ZERO — Najaah Kappil · Sabith Ali C · Vyshanv V · Nagalekshmi T K
+              TEAM ZERO — Najaah Kappil · Sabith Ali C · Vyshnav V · Nagalekshmi T K
             </span>
             <span>Adi Shankara Institute of Engineering and Technology · KLWIC Hackathon</span>
           </footer>
